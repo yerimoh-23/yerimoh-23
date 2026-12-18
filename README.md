@@ -30,14 +30,3 @@ Bilingual in Korean and English.
 ![Git](https://img.shields.io/badge/-Git-F05032?&logo=Git&logoColor=white)
 ![HTML5](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css)
-
----
-
-### Featured Projects 📂
-
-| Project | Stack | Description |
-|---|---|---|
-| [Starting Salary Prediction](https://github.com/yerimoh-23/MachineLearning-StartingSalaryPredictionModel) | Python | Regression model across 444 U.S. colleges — R² ≈ 0.80 |
-| [Global Development Clustering](https://github.com/yerimoh-23/2023-Global-Development-Prosperity) | R | K-means clustering of 167 countries across 12 indicators |
-| [F1 Pit Stop Strategy Analysis](https://github.com/yerimoh-23/F1-MiamiGP-Pit-Stop-Analysis) | R | Logistic regression on 1,111 laps of race telemetry |
-| [Fractal Growth Simulation](https://github.com/yerimoh-23/FractalGrowth-ModelingProject) | NetLogo, R | Agent-based simulation for polymer growth dynamics |
