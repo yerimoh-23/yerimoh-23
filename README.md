@@ -3,23 +3,19 @@
 [![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/yerimoh323/)](https://www.linkedin.com/in/yerimoh323/)
 [![Gmail Badge](https://img.shields.io/badge/Gmail-d14836?style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:yerim23oh@gmail.com)](mailto:yerim23oh@gmail.com)
 
-Statistics graduate (Mount Holyoke College) based in Seoul, Korea.
+Statistics graduate (B.A. Statistics, minor in Computer Science, Mount Holyoke College) based in Seoul, Korea.
 
-I work across the full data workflow — cleaning and validating data, building models, 
-and translating results into decisions that actually get used.
-I believe analysis only creates value when the data behind it can be trusted,
-and when the output is clear enough for the right people to act on.
+I work across the full data workflow — cleaning and validating data, building and comparing models, and translating results into decisions that actually get used. I believe analysis only creates value when the data behind it can be trusted, and when the output is clear enough for the right people to act on.
 
-Bilingual in Korean and English. Open to data analytics, 
-data engineering, and strategy & planning roles.
+Bilingual in Korean and English.
 
 ---
 
 ### What I Work On 🔎
 - Data validation, quality checks & inconsistency detection
-- Statistical modeling, regression & predictive analysis
+- Statistical modeling: regression, classification, clustering, cross-validation
 - Exploratory data analysis & visualization
-- Survey design, administration & reporting (Qualtrics)
+- Survey design, administration & reporting
 - Stakeholder reporting in Korean & English
 
 ---
